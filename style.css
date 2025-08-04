@@ -1,0 +1,22 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to bottom, #000000, #1a1a1a);
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    padding: 20px;
+}
+.logo {
+    max-width: 150px;
+    margin: 20px auto;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 20px;
+    cursor: pointer;
+}
